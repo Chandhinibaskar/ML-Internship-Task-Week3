@@ -1,0 +1,39 @@
+# ML Internship - Week 3: Train Two Models
+
+This project is my Week 3 task for the Machine Learning internship at Yuva Intern. The goal is to train two models on the Titanic dataset, measure them with the right metrics, and compare them.
+
+## Dataset
+Titanic dataset, loaded with seaborn (`sns.load_dataset('titanic')`). The target is `survived` (0 or 1), so this is a classification problem.
+
+## What the notebook covers
+1. **Preprocessing:** missing values handled, text columns one-hot encoded, numeric columns scaled, and an 80/20 train/test split (same steps as Week 2)
+2. **Model 1:** Logistic Regression, a simple and interpretable linear model
+3. **Model 2:** Random Forest, an ensemble of decision trees that can capture non-linear patterns
+4. **Evaluation:** accuracy, precision, recall and a confusion matrix for both models on the unseen test set
+5. **Comparison:** both models side by side in a results table
+
+## Results
+
+| Model | Accuracy | Precision | Recall |
+|---|---|---|---|
+| Logistic Regression | add your value | add your value | add your value |
+| Random Forest | add your value | add your value | add your value |
+
+## Conclusion
+Write 2-3 lines here on which model performed better and why, based on your results.
+
+## Metrics explained
+- **Accuracy:** share of all predictions that were correct
+- **Precision:** of the passengers predicted to survive, how many actually survived
+- **Recall:** of the passengers who actually survived, how many the model found
+- **Confusion matrix:** counts of correct and wrong predictions for each class
+
+## Tools used
+Python, pandas, seaborn, matplotlib, scikit-learn, Google Colab
+
+
+## How to run
+Open `ml-internship-week1.ipynb` in Google Colab or Jupyter Notebook and run all cells from top to bottom.
+
+## Author
+Chandhini Baskar
